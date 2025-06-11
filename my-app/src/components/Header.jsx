@@ -13,10 +13,10 @@ const Header = () => {
   const containerRef = useRef(null);
   const location = useLocation();
 
-  // close mobile menu on navigation
+  // Close mobile menu on navigation
   useEffect(() => setMenuOpen(false), [location]);
 
-  // close when clicking outside
+  // Close when clicking outside
   useEffect(() => {
     const handleClickOutside = (e) => {
       if (containerRef.current && !containerRef.current.contains(e.target)) {
@@ -28,19 +28,12 @@ const Header = () => {
       document.addEventListener('mousedown', handleClickOutside);
     }
 
-            <ul className={`menuItems ${menuOpen ? 'open' : ''}`}>
-              {[
-                { to: '/', label: 'Home' },
-                {
-                  to: '/recruitment',
-                  label: 'Recruitment Fall 2025',
-                  special: true,
-                },
-                    className={({ isActive }) =>
-                      `${isActive ? 'active' : ''} ${special ? 'special-btn' : ''}`.trim()
-                    }
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+    };
+  }, [menuOpen]);
 
-                { to: '/recruitment', label: 'Recruitment Fall 2025', special: true },
+  return (
     <header>
       <div className="header-content">
         <nav>
@@ -62,18 +55,25 @@ const Header = () => {
               />
             </div>
 
-                        <ul className={`menuItems ${menuOpen ? 'open' : ''}`}>
-              {[{ to: '/', label: 'Home' },
+            <ul className={`menuItems ${menuOpen ? 'open' : ''}`}>
+              {[
+                { to: '/', label: 'Home' },
                 { to: '/donate', label: 'Donate' },
                 { to: '/members', label: 'Members' },
                 { to: '/philanthropy', label: 'Philanthropy' },
-                { to: '/recruitment', label: 'Recruitment', special: true },
+                {
+                  to: '/recruitment',
+                  label: 'Recruitment Fall 2025',
+                  special: true,
+                },
               ].map(({ to, label, special }) => (
                 <li key={to}>
                   <NavLink
                     to={to}
                     end
-                    className={({ isActive }) => `${isActive ? 'active' : ''} ${special ? 'special-btn' : ''}`.trim()}
+                    className={({ isActive }) =>
+                      `${isActive ? 'active' : ''} ${special ? 'special-btn' : ''}`.trim()
+                    }
                     onClick={() => setMenuOpen(false)}
                   >
                     {label}
