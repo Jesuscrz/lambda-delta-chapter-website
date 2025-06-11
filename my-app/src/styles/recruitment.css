@@ -16,14 +16,6 @@
   text-align: center;
 }
 
-.recruitment-page .tabling {
-  width: 100%;
-  max-width: 600px;
-  border-radius: 8px;
-  margin: 0 auto 20px auto;
-  display: block;
-}
-
 .events-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -37,6 +29,14 @@
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   padding: 10px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
 
 .event-card img {

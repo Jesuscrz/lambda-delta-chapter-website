@@ -1,7 +1,6 @@
 import React from 'react';
 import '../styles/recruitment.css';
 
-import recruitmentImage from '../assets/images/RecruitmentBlurred.png';
 import bidDay from '../assets/images/bidDaySpring2024.jpg';
 import nominee from '../assets/images/balford-nominee-temp.jpg';
 import collin from '../assets/images/collinoneil.jpg';
@@ -60,7 +59,6 @@ const Recruitment = () => (
 
     <section className="section">
       <h2>Tabling Schedule</h2>
-      <img src={recruitmentImage} alt="Recruitment table" className="tabling" />
       <p>
         September 8–12, 11:00 AM – 2:00 PM @ Pavilion Lawn. Stop by to meet
         brothers, grab info, and ask questions about joining.
