@@ -70,7 +70,7 @@ const Recruitment = () => (
       <div className="events-grid">
         {events.map(({ name, date, time, location, image }) => (
           <div key={name} className="event-card">
-            <img src={image} alt={name} />
+            <img src={image} srcSet={`${image} 1x, ${image} 2x`} alt={name} loading="lazy" />
             <h3>{name}</h3>
             <p>{date}</p>
             <p>{time}</p>
