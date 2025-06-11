@@ -58,14 +58,6 @@ const Recruitment = () => (
     <h1>Recruitment Fall 2025</h1>
 
     <section className="section">
-      <h2>Tabling Schedule</h2>
-      <p>
-        September 8–12, 11:00 AM – 2:00 PM @ Pavilion Lawn. Stop by to meet
-        brothers, grab info, and ask questions about joining.
-      </p>
-    </section>
-
-    <section className="section">
       <h2>Event Schedule</h2>
       <div className="events-grid">
         {events.map(({ name, date, time, location, image }) => (
