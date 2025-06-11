@@ -34,7 +34,9 @@
   text-align: center;
   display: flex;
   flex-direction: column;
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
   will-change: transform;
 }
 

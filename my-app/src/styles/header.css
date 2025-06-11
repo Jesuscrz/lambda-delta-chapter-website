@@ -118,19 +118,20 @@ nav ul a.special-btn {
   border-radius: 24px;
   padding: 10px 20px;
   box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
-  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    background 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+nav ul a.special-btn:hover {
   background: linear-gradient(145deg, #555, #222);
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.35);
   transform: scale(1.06);
 }
 
-  background: linear-gradient(145deg, #444, #111);
-  background-color: #222;
-  transform: scale(1.05);
-}
-
 nav ul a.special-btn.active {
-  background-color: #000;
+  background: linear-gradient(145deg, #444, #111);
 }
 
 @media (max-width: 768px) {
