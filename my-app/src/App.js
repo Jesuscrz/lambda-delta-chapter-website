@@ -8,6 +8,7 @@ import Members from './components/Members';
 import Archive from './components/Archive';
 import Philanthropy from './components/Philanthropy';
 import Alumni from './components/Alumni';
+import Recruitment from './components/Recruitment';
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         <Route path="/members" element={<Members />} />
         <Route path="/archive" element={<Archive />} />
         <Route path="/philanthropy" element={<Philanthropy />} />
+        <Route path="/recruitment" element={<Recruitment />} />
         <Route path="/alumni" element={<Alumni />} />
       </Routes>
     </Router>

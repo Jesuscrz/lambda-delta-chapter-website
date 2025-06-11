@@ -112,6 +112,19 @@ nav ul a.active {
   transform: none;
 }
 
+nav ul a.special-btn {
+  background-color: #000;
+  color: #fff;
+}
+
+nav ul a.special-btn:hover {
+  background-color: #333;
+}
+
+nav ul a.special-btn.active {
+  background-color: #000;
+}
+
 @media (max-width: 768px) {
   .header-content {
     align-items: center;

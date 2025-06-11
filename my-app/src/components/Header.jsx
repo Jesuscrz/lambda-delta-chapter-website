@@ -52,18 +52,18 @@ const Header = () => {
               />
             </div>
 
-            <ul className={`menuItems ${menuOpen ? 'open' : ''}`}>
-              {[
-                { to: '/', label: 'Home' },
+                        <ul className={`menuItems ${menuOpen ? 'open' : ''}`}>
+              {[{ to: '/', label: 'Home' },
                 { to: '/donate', label: 'Donate' },
                 { to: '/members', label: 'Members' },
                 { to: '/philanthropy', label: 'Philanthropy' },
-              ].map(({ to, label }) => (
+                { to: '/recruitment', label: 'Recruitment', special: true },
+              ].map(({ to, label, special }) => (
                 <li key={to}>
                   <NavLink
                     to={to}
                     end
-                    className={({ isActive }) => (isActive ? 'active' : '')}
+                    className={({ isActive }) => `${isActive ? 'active' : ''} ${special ? 'special-btn' : ''}`.trim()}
                     onClick={() => setMenuOpen(false)}
                   >
                     {label}
