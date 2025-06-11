@@ -33,7 +33,7 @@ const Header = () => {
     };
   }, [menuOpen]);
 
-  return (
+                { to: '/recruitment', label: 'Recruitment Fall 2025', special: true },
     <header>
       <div className="header-content">
         <nav>
