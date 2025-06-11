@@ -28,10 +28,17 @@ const Header = () => {
       document.addEventListener('mousedown', handleClickOutside);
     }
 
-    return () => {
-      document.removeEventListener('mousedown', handleClickOutside);
-    };
-  }, [menuOpen]);
+            <ul className={`menuItems ${menuOpen ? 'open' : ''}`}>
+              {[
+                { to: '/', label: 'Home' },
+                {
+                  to: '/recruitment',
+                  label: 'Recruitment Fall 2025',
+                  special: true,
+                },
+                    className={({ isActive }) =>
+                      `${isActive ? 'active' : ''} ${special ? 'special-btn' : ''}`.trim()
+                    }
 
                 { to: '/recruitment', label: 'Recruitment Fall 2025', special: true },
     <header>
