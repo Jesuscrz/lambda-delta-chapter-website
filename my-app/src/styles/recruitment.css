@@ -18,6 +18,21 @@
 
 .greek-letters {
   font-family: 'Playfair Display', serif;
+.recruitment-quote {
+  text-align: center;
+  font-style: italic;
+  color: #555;
+  margin-top: -4px;
+  margin-bottom: var(--gutter);
+}
+
+.recruitment-quote cite {
+  display: block;
+  font-size: 0.95rem;
+  margin-top: 4px;
+  color: #666;
+}
+
   font-size: clamp(2.4rem, 6vw, 3.2rem); /* was 2.2–2.8rem */
   color: #0059b2;
   letter-spacing: 2px;

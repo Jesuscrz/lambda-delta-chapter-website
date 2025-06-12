@@ -59,6 +59,12 @@ const Recruitment = () => (
       <span className="greek-letters">ΣΧ</span>
       <h1>Recruitment Fall 2025</h1>
     </div>
+    <blockquote className="recruitment-quote">
+      <p>
+        “Men join fraternities, leaders of men join Sigma Chi.”
+      </p>
+      <cite>— John Wayne</cite>
+    </blockquote>
 
     <section className="section">
       <h2>Event Schedule</h2>
