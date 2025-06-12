@@ -61,9 +61,9 @@ const Recruitment = () => (
     </div>
     <blockquote className="recruitment-quote">
       <p>
-        “Men join fraternities, leaders of men join Sigma Chi.”
+        “Men join fraternities, leaders of men join Sigma Chi.”{' '}
+        <cite>— John Wayne</cite>
       </p>
-      <cite>— John Wayne</cite>
     </blockquote>
 
     <section className="section">
