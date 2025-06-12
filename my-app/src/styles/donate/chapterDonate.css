@@ -5,7 +5,7 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  background-color: #fff;
+  background-color: var(--bg-color);
   margin-bottom: 40px;
   padding: 20px;
   border-radius: 8px;
@@ -20,7 +20,7 @@
 
 .donation-content h1 {
   margin-bottom: 10px;
-  color: #2c3e50;
+  color: var(--heading-color);
   font-size: 2rem;
 }
 

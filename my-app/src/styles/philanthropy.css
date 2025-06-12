@@ -2,7 +2,7 @@
 .philanthropy-page {
   margin: 0;
   padding: 0;
-  color: #333;
+  color: var(--text-color);
 }
 
 /* ─── Global headings ────────────────────────────────────────────────────────── */
@@ -50,7 +50,7 @@ h1 {
 /* ─── Content section & title ───────────────────────────────────────────────── */
 .content-section {
   padding: 40px 40px;
-  background-color: #f9f9f9;
+  background-color: var(--bg-color);
 }
 
 /* ─── Two-column flex layout (1/3 – 2/3 split) ─────────────────────────────── */

@@ -28,6 +28,11 @@ The root of the repository only includes this README and a lockfile. The React a
 - **Member Directory** that reads `brother-info.xlsx` at runtime using the `xlsx` library and groups members by committee.
 - **Donate page** with options to support the chapter directly or donate to the Huntsman Cancer Institute.
 - Fully responsive layout for desktop and mobile.
+- **Dark mode** that respects your system preference and includes a toggle in the navigation bar.
+
+### Dark mode
+
+The site automatically follows your system's color scheme. Use the "Dark Mode" button next to the Instagram link in the header to switch themes manually. Your choice is saved in your browser.
 
 ## Installing and running
 

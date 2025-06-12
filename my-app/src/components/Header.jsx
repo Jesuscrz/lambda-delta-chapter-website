@@ -2,6 +2,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import '../styles/header.css';
+import useDarkMode from '../hooks/useDarkMode';
 
 // Image imports
 import logo from '../assets/images/navbar/LambdaDeltaLogo.png';
@@ -10,6 +11,7 @@ import hamburgerIcon from '../assets/images/navbar/hamburgerMenuIcon.png';
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [theme, setTheme] = useDarkMode();
   const containerRef = useRef(null);
   const location = useLocation();
 
@@ -85,6 +87,12 @@ const Header = () => {
           >
             @ucmsigmachi
           </a>
+          <button
+            className="theme-toggle"
+            onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+          >
+            {theme === 'dark' ? 'Light Mode' : 'Dark Mode'}
+          </button>
         </div>
       </div>
     </header>
