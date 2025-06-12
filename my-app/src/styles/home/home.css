@@ -52,6 +52,7 @@ body {
   font-size: clamp(1.1rem, 2vw, 1.2rem);
   color: #222222b6;
   font-family: 'Playfair Display', serif;
+  font-weight: 800;
 }
 
 /* Recruitment Video Section */

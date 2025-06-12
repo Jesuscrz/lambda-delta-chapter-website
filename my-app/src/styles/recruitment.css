@@ -20,8 +20,6 @@
   text-align: center;
   font-family: 'Playfair Display', serif;
   font-weight: 400;
-  font-family: 'Playfair Display', serif;
-
   color: #555;
   margin-top: -20px;
   margin-bottom: var(--gutter);
@@ -30,9 +28,9 @@
 .recruitment-quote cite {
   display: inline;
   font-size: 1.1rem;
-  margin-left: 0.5em; 
+  margin-left: 0.5em;
   color: #666;
-  font-style: normal; 
+  font-style: normal;
 }
 
 .greek-letters {
@@ -100,10 +98,6 @@
 
 .event-card:hover img {
   transform: scale(1.04);
-}
-
-.note {
-  margin-top: var(--gutter);
 }
 
 @media (max-width: 600px) {

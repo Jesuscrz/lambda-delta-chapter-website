@@ -1,4 +1,3 @@
-import React from 'react';
 import '../styles/recruitment.css';
 
 import bidDay from '../assets/images/bidDaySpring2024.jpg';
@@ -62,10 +61,9 @@ const Recruitment = () => (
     <blockquote className="recruitment-quote">
       <p>
         “Men join fraternities, leaders of men join Sigma Chi.”{' '}
-        <cite>— John Wayne</cite>
+        <cite>— John Wayne (USC, 1927)</cite>
       </p>
     </blockquote>
-
     <section className="section">
       <h2>Event Schedule</h2>
       <div className="events-grid">
@@ -84,10 +82,6 @@ const Recruitment = () => (
           </div>
         ))}
       </div>
-      <p className="note">
-        Join us at any event to get to know the chapter — attending multiple is
-        encouraged!
-      </p>
     </section>
   </div>
 );

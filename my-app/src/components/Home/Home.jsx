@@ -1,4 +1,3 @@
-import React from 'react';
 import '../../styles/home/home.css';
 
 import Footer from '../Footer';
@@ -31,7 +30,8 @@ const Home = () => {
               experiences that extend well beyond college.
             </p>
             <p className="important-quote">
-              Men join fraternities. Leaders of men join Sigma Chi.
+              “Men join fraternities, leaders of men join Sigma Chi.”
+              <span>&nbsp;&nbsp;— John Wayne</span>
             </p>
           </div>
         </section>
