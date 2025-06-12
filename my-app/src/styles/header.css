@@ -97,10 +97,6 @@ nav ul a:hover {
   background: linear-gradient(145deg, #0059b2, #003d79);
 }
 
-  background: linear-gradient(145deg, #0066c2, #004c8f);
-  background: linear-gradient(145deg, #0059b2, #003d79);
-}
-
 .menuBtn:hover,
 .menuBtn:focus {
   transform: scale(1.1);
@@ -113,7 +109,7 @@ nav ul a.active {
 }
 
 nav ul a.special-btn {
-  background: linear-gradient(145deg, #444, #111);
+  background: linear-gradient(145deg, #cca568, #8f5d0c);
   color: #fff;
   border-radius: 24px;
   padding: 10px 20px;
@@ -125,13 +121,13 @@ nav ul a.special-btn {
 }
 
 nav ul a.special-btn:hover {
-  background: linear-gradient(145deg, #555, #222);
+  background: linear-gradient(145deg, #ebd5b0, #a27327);
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.35);
   transform: scale(1.06);
 }
 
 nav ul a.special-btn.active {
-  background: linear-gradient(145deg, #444, #111);
+  background: linear-gradient(145deg, #e2c38a, #a27327);
 }
 
 @media (max-width: 768px) {

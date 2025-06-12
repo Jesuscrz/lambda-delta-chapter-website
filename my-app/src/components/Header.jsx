@@ -63,7 +63,7 @@ const Header = () => {
                 { to: '/philanthropy', label: 'Philanthropy' },
                 {
                   to: '/recruitment',
-                  label: 'Recruitment Fall 2025',
+                  label: 'Recruitment 2025',
                   special: true,
                 },
               ].map(({ to, label, special }) => (
