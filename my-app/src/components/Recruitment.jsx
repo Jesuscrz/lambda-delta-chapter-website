@@ -55,7 +55,10 @@ const events = [
 
 const Recruitment = () => (
   <div className="recruitment-page">
-    <h1>Recruitment Fall 2025</h1>
+    <div className="recruitment-heading">
+      <span className="greek-letters">ΣΧ</span>
+      <h1>Recruitment Fall 2025</h1>
+    </div>
 
     <section className="section">
       <h2>Event Schedule</h2>

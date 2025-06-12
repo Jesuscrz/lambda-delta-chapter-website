@@ -94,11 +94,11 @@ nav ul a:hover {
 }
 
 .menuBtn-wrapper {
-  transition: transform 0.1s ease;
+  background: linear-gradient(145deg, #0059b2, #003d79);
 }
 
-.menuBtn-wrapper.open {
-  transform: rotate(180deg);
+  background: linear-gradient(145deg, #0066c2, #004c8f);
+  background: linear-gradient(145deg, #0059b2, #003d79);
 }
 
 .menuBtn:hover,
