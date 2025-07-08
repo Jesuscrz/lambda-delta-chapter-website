@@ -7,6 +7,7 @@ import '../styles/header.css';
 import logo from '../assets/images/navbar/LambdaDeltaLogo.png';
 import closeIcon from '../assets/images/navbar/closeIcon.png';
 import hamburgerIcon from '../assets/images/navbar/hamburgerMenuIcon.png';
+import newTabIcon from '../assets/images/navbar/newTab.svg';
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -70,6 +71,24 @@ const Header = () => {
                   </NavLink>
                 </li>
               ))}
+              <li>
+                <a
+                  href="https://conclave.sigmachi.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Conclave
+                  <img
+                    src={newTabIcon}
+                    alt="Opens in new tab"
+                    style={{
+                      marginLeft: '8px',
+                      height: '1em',
+                      verticalAlign: 'middle',
+                    }}
+                  />
+                </a>
+              </li>
             </ul>
           </div>
         </nav>
