@@ -71,29 +71,20 @@ const Header = () => {
                   </NavLink>
                 </li>
               ))}
-              <li>
-                <a
-                  href="https://conclave.sigmachi.org"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Conclave
-                  <img
-                    src={newTabIcon}
-                    alt="Opens in new tab"
-                    style={{
-                      marginLeft: '8px',
-                      height: '1em',
-                      verticalAlign: 'middle',
-                    }}
-                  />
-                </a>
-              </li>
             </ul>
           </div>
         </nav>
 
         <div className="instagram">
+          <a
+            className="conclave-link"
+            href="https://conclave.sigmachi.org"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Conclave
+            <img src={newTabIcon} alt="Opens in new tab" />
+          </a>
           <a
             href="https://instagram.com/ucmsigmachi"
             target="_blank"
