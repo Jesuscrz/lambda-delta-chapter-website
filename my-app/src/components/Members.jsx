@@ -86,7 +86,8 @@ const Members = () => {
   );
 
   return (
-    <div className="members-page">
+    <div className="members-wrapper">
+      <div className="members-page">
       <section className="list-section">
         <h2>Head Table</h2>
         {headTable.length ? renderTable(headTable) : <p>No members</p>}
@@ -106,6 +107,7 @@ const Members = () => {
         <h2>Actives</h2>
         {actives.length ? renderTable(actives, true) : <p>No members</p>}
       </section>
+      </div>
       <Footer />
     </div>
   );
