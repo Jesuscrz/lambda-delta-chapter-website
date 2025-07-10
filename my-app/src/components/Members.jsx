@@ -88,25 +88,25 @@ const Members = () => {
   return (
     <div className="members-wrapper">
       <div className="members-page">
-      <section className="list-section">
-        <h2>Head Table</h2>
-        {headTable.length ? renderTable(headTable) : <p>No members</p>}
-      </section>
+        <section className="list-section">
+          <h2>Head Table</h2>
+          {headTable.length ? renderTable(headTable) : <p>No members</p>}
+        </section>
 
-      <section className="list-section">
-        <h2>Executive Committee</h2>
-        {executive.length ? renderTable(executive) : <p>No members</p>}
-      </section>
+        <section className="list-section">
+          <h2>Executive Committee</h2>
+          {executive.length ? renderTable(executive) : <p>No members</p>}
+        </section>
 
-      <section className="list-section">
-        <h2>Outreach Committee</h2>
-        {outreach.length ? renderTable(outreach) : <p>No members</p>}
-      </section>
+        <section className="list-section">
+          <h2>Outreach Committee</h2>
+          {outreach.length ? renderTable(outreach) : <p>No members</p>}
+        </section>
 
-      <section className="list-section">
-        <h2>Actives</h2>
-        {actives.length ? renderTable(actives, true) : <p>No members</p>}
-      </section>
+        <section className="list-section">
+          <h2>Actives</h2>
+          {actives.length ? renderTable(actives, true) : <p>No members</p>}
+        </section>
       </div>
       <Footer />
     </div>
