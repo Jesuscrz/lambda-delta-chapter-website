@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import '../styles/members.css';
 import * as XLSX from 'xlsx';
+import Footer from './Footer';
 
 const Members = () => {
   const [data, setData] = useState([]);
@@ -105,6 +106,7 @@ const Members = () => {
         <h2>Actives</h2>
         {actives.length ? renderTable(actives, true) : <p>No members</p>}
       </section>
+      <Footer />
     </div>
   );
 };
