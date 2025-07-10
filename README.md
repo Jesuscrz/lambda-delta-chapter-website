@@ -31,6 +31,9 @@ The root of the repository only includes this README and a lockfile. The React a
 
 ## Installing and running
 
+This project requires **Node.js 20** or later to enable the built-in `fetch`
+API used by the tests.
+
 1. Install dependencies from the `my-app` directory:
    ```bash
    cd my-app

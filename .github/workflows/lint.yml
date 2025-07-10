@@ -20,7 +20,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v3
         with:
-          node-version: '16'        # or whatever version you target
+          node-version: '20'        # or whatever version you target
           cache: 'npm'              # caches ~/.npm for faster installs
 
       - name: Install dependencies
