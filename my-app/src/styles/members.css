@@ -4,6 +4,16 @@
   padding: 0 1rem;
 }
 
+.members-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.members-wrapper footer {
+  margin-top: auto;
+}
+
 .list-section {
   margin-bottom: 2.5rem;
 }
