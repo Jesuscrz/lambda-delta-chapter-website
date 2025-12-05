@@ -13,7 +13,7 @@ const SecretePage = () => {
     'Welcome, Worthy Brother ...',
     'Always Remember ...',
     'In Hoc Till She Chokes...',
-    'I Bid you God Speed in the Sacred Bonds of Sigma Chi',
+    'Bidding you Godspeed, my brothers, I greet you forever in the sacred bonds of Sigma Chi!',
   ];
 
   const typingSpeed = 100;

@@ -50,7 +50,7 @@ const Challenge = () => {
         } else {
           navigate('/secret');
         }
-      }, 1000);
+      }, 250);
     } else {
       navigate('/');
     }
@@ -59,8 +59,6 @@ const Challenge = () => {
 
   return (
     <div className="challenge-page">
-      <h1 className="challenge-title">The Challenge</h1>
-
       <div className="question-container">
         <div className="typewriter-text">
           {displayedText}
