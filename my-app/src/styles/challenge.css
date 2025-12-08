@@ -5,7 +5,7 @@
   justify-content: flex-start;
   min-height: 100vh;
   padding: 4rem 2rem 2rem 2rem;
-  background: linear-gradient(180deg, #003366 20%, #FEC141 90%);
+  background: linear-gradient(180deg, #003366 20%, #fec141 90%);
   color: #ffffff;
   font-family: 'Arial', sans-serif;
 }
@@ -33,10 +33,12 @@
 }
 
 @keyframes blink {
-  0%, 50% {
+  0%,
+  50% {
     opacity: 1;
   }
-  51%, 100% {
+  51%,
+  100% {
     opacity: 0;
   }
 }
@@ -72,7 +74,7 @@
 }
 
 .answer-input:focus {
-  border-color: #FEC141;
+  border-color: #fec141;
   box-shadow: 0 0 20px rgba(255, 107, 107, 0.3);
   transform: scale(1.05);
 }
@@ -97,7 +99,7 @@
 .submit-button {
   padding: 12px 30px;
   font-size: 1.1rem;
-  background: linear-gradient(45deg, #00A3E0, #FEC141);  
+  background: linear-gradient(45deg, #00a3e0, #fec141);
   color: white;
   border: none;
   border-radius: 25px;
