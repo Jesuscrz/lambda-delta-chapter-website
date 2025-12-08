@@ -1,6 +1,6 @@
 import { useCallback, useRef, useEffect } from 'react';
 
-function useKnockDetector(pattern, onValid, tol = 100, reset = 3000) {
+function useKnockDetector(pattern, onValid, tol = 200, reset = 3000) {
   const pressTimeStamps = useRef([]);
   const resetRef = useRef(null);
 
