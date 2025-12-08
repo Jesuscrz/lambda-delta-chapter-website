@@ -1,8 +1,9 @@
 {
   "files": {
-    "main.css": "/static/css/main.46ab1951.css",
-    "main.js": "/static/js/main.a0ab40e4.js",
+    "main.css": "/static/css/main.97924c61.css",
+    "main.js": "/static/js/main.991c6351.js",
     "static/js/488.9c92ff38.chunk.js": "/static/js/488.9c92ff38.chunk.js",
+    "static/media/secret-F25.mov": "/static/media/secret-F25.8291bfe09286b068d1dd.mov",
     "static/media/recruitmentVid.MOV": "/static/media/recruitmentVid.e91d7f26fcc495c86bbb.MOV",
     "static/media/SigCylinder.jpg": "/static/media/SigCylinder.b71b75443306a4330787.jpg",
     "static/media/Story.jpg": "/static/media/Story.639e2dd118ebe0a744f6.jpg",
@@ -20,15 +21,15 @@
     "static/media/collinoneil.jpg": "/static/media/collinoneil.aad63c45442ebcbf365d.jpg",
     "static/media/stock-background-image.jpeg": "/static/media/stock-background-image.cf4378e93c0df8da7e24.jpeg",
     "static/media/Derby_Days_Recap_2025.png": "/static/media/Derby_Days_Recap_2025.a94147c5a3919758c10e.png",
-    "static/media/UC-Merced-SigmaChi-ExpectMore.svg": "/static/media/UC-Merced-SigmaChi-ExpectMore.2ed405827bbeb7900c541bdf55414b06.svg",
+    "static/media/UC-Merced-SigmaChi-ExpectMore.svg": "/static/media/UC-Merced-SigmaChi-ExpectMore.7a8aac4603023bb40e73c7bb0cf199c2.svg",
     "index.html": "/index.html",
-    "static/media/newTab.svg": "/static/media/newTab.a9fdb14610655e769d99a6b9df4e31b1.svg",
-    "main.46ab1951.css.map": "/static/css/main.46ab1951.css.map",
-    "main.a0ab40e4.js.map": "/static/js/main.a0ab40e4.js.map",
+    "static/media/newTab.svg": "/static/media/newTab.062f6ccf95bccc15bd1db39dcc2540a5.svg",
+    "main.97924c61.css.map": "/static/css/main.97924c61.css.map",
+    "main.991c6351.js.map": "/static/js/main.991c6351.js.map",
     "488.9c92ff38.chunk.js.map": "/static/js/488.9c92ff38.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.46ab1951.css",
-    "static/js/main.a0ab40e4.js"
+    "static/css/main.97924c61.css",
+    "static/js/main.991c6351.js"
   ]
 }
