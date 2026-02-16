@@ -1,13 +1,12 @@
 {
   "files": {
     "main.css": "/static/css/main.97924c61.css",
-    "main.js": "/static/js/main.872fe43f.js",
+    "main.js": "/static/js/main.d5d7a3f3.js",
     "static/js/488.9c92ff38.chunk.js": "/static/js/488.9c92ff38.chunk.js",
     "static/media/secret-F25.mov": "/static/media/secret-F25.8291bfe09286b068d1dd.mov",
     "static/media/recruitmentVid.MOV": "/static/media/recruitmentVid.e91d7f26fcc495c86bbb.MOV",
     "static/media/SigCylinder.jpg": "/static/media/SigCylinder.b71b75443306a4330787.jpg",
     "static/media/Story.jpg": "/static/media/Story.639e2dd118ebe0a744f6.jpg",
-    "static/media/BOTM.png": "/static/media/BOTM.102e365f3bc660a26e40.png",
     "static/media/derby_games_2025.jpg": "/static/media/derby_games_2025.80d59997afa01b0d2f51.jpg",
     "static/media/bidDaySpring2024.jpg": "/static/media/bidDaySpring2024.f5b6841ba948ec2feace.jpg",
     "static/media/nieceBidDaySpeechSpring2024.jpg": "/static/media/nieceBidDaySpeechSpring2024.c554145a67d27356fab1.jpg",
@@ -25,11 +24,11 @@
     "index.html": "/index.html",
     "static/media/newTab.svg": "/static/media/newTab.062f6ccf95bccc15bd1db39dcc2540a5.svg",
     "main.97924c61.css.map": "/static/css/main.97924c61.css.map",
-    "main.872fe43f.js.map": "/static/js/main.872fe43f.js.map",
+    "main.d5d7a3f3.js.map": "/static/js/main.d5d7a3f3.js.map",
     "488.9c92ff38.chunk.js.map": "/static/js/488.9c92ff38.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.97924c61.css",
-    "static/js/main.872fe43f.js"
+    "static/js/main.d5d7a3f3.js"
   ]
 }
