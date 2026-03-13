@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import '../styles/members.css';
-import ExcelJS from 'exceljs';
 import Footer from './Footer';
 
 const Members = () => {
@@ -17,41 +16,12 @@ const Members = () => {
     return committees.includes(code);
   };
 
-  // Load the Excel file
+  // Load the pre-generated JSON (converted from brother-info.xlsx at build time)
   useEffect(() => {
-    fetch(`/data/brother-info.xlsx`)
-      .then((res) => {
-        if (!res.ok) {
-          throw new Error('Failed to fetch Excel file');
-        }
-        return res.arrayBuffer();
-      })
-      .then(async (buffer) => {
-        const workbook = new ExcelJS.Workbook();
-        await workbook.xlsx.load(buffer);
-        const worksheet = workbook.worksheets[0];
-        const allRows = [];
-        worksheet.eachRow((row) => allRows.push(row.values.slice(1)));
-        const [headers, ...dataRows] = allRows;
-        const raw = dataRows.map((row) =>
-          Object.fromEntries(headers.map((h, i) => [h, row[i]]))
-        );
-
-        const processed = raw.map((item) => ({
-          name: item.Name,
-          grad: item.Class,
-          positions: item['Position(s)']
-            ? item['Position(s)'].split(',').map((pos) => pos.trim())
-            : [],
-          gradDate: item['Grad Year'] || 'TBD',
-          committee: item['Committee'] ? item['Committee'].trim() : '',
-        }));
-
-        setData(processed);
-      })
-      .catch((error) => {
-        console.error('Error loading Excel file:', error);
-      });
+    fetch('/data/brother-info.json')
+      .then((r) => r.json())
+      .then((json) => setData(json))
+      .catch((err) => console.error('Error loading member data:', err));
   }, []);
 
   // Group members by committee
