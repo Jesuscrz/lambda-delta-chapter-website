@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import '../styles/members.css';
-import * as XLSX from 'xlsx';
+import ExcelJS from 'exceljs';
 import Footer from './Footer';
 
 const Members = () => {
@@ -19,17 +19,23 @@ const Members = () => {
 
   // Load the Excel file
   useEffect(() => {
-    fetch(`${process.env.PUBLIC_URL}/data/brother-info.xlsx`)
+    fetch(`/data/brother-info.xlsx`)
       .then((res) => {
         if (!res.ok) {
           throw new Error('Failed to fetch Excel file');
         }
         return res.arrayBuffer();
       })
-      .then((buffer) => {
-        const wb = XLSX.read(buffer, { type: 'array' });
-        const ws = wb.Sheets[wb.SheetNames[0]];
-        const raw = XLSX.utils.sheet_to_json(ws);
+      .then(async (buffer) => {
+        const workbook = new ExcelJS.Workbook();
+        await workbook.xlsx.load(buffer);
+        const worksheet = workbook.worksheets[0];
+        const allRows = [];
+        worksheet.eachRow((row) => allRows.push(row.values.slice(1)));
+        const [headers, ...dataRows] = allRows;
+        const raw = dataRows.map((row) =>
+          Object.fromEntries(headers.map((h, i) => [h, row[i]]))
+        );
 
         const processed = raw.map((item) => ({
           name: item.Name,
