@@ -11,18 +11,18 @@
   {
     "name": "Sanjay Kumar",
     "grad": "Chi",
-    "positions": [],
+    "positions": [
+      "Magister"
+    ],
     "gradDate": "TBD",
-    "committee": ""
+    "committee": "EC"
   },
   {
     "name": "Jayden Menchaca",
     "grad": "Chi",
-    "positions": [
-      "Kustos"
-    ],
+    "positions": [],
     "gradDate": "TBD",
-    "committee": "EC"
+    "committee": ""
   },
   {
     "name": "Nathan Nugen",
@@ -37,31 +37,14 @@
     "name": "Raul Nunes",
     "grad": "Chi",
     "positions": [
-      "Pro Consul",
-      "Recruitment Chairman"
+      "Pro Consul"
     ],
     "gradDate": "TBD",
     "committee": "HT, EC"
   },
   {
-    "name": "Aidan Sgarlato",
-    "grad": "Chi",
-    "positions": [
-      "Magister"
-    ],
-    "gradDate": "TBD",
-    "committee": "EC"
-  },
-  {
-    "name": "Kshitij Tamang",
-    "grad": "Chi",
-    "positions": [],
-    "gradDate": "TBD",
-    "committee": ""
-  },
-  {
     "name": "Robert Hicks",
-    "grad": "Psi",
+    "grad": "Chi",
     "positions": [],
     "gradDate": "TBD",
     "committee": ""
@@ -76,27 +59,21 @@
     "committee": "HT, OC"
   },
   {
-    "name": "Malcolm Marshall",
+    "name": "Sam Hubbell",
     "grad": "Psi",
     "positions": [],
     "gradDate": "TBD",
     "committee": ""
   },
   {
-    "name": "Sam Hubbell",
+    "name": "Joshua Jessen",
     "grad": "Omega",
     "positions": [
-      "RMF"
+      "Brotherhood Chairman",
+      "Standards Chairman"
     ],
     "gradDate": "TBD",
     "committee": "EC"
-  },
-  {
-    "name": "Joshua Jessen",
-    "grad": "Omega",
-    "positions": [],
-    "gradDate": "TBD",
-    "committee": ""
   },
   {
     "name": "Hector Manriquez",
@@ -108,52 +85,48 @@
   {
     "name": "Tyler Roman",
     "grad": "Omega",
-    "positions": [],
-    "gradDate": "TBD",
-    "committee": ""
-  },
-  {
-    "name": "Matthew Warthon",
-    "grad": "Omega",
     "positions": [
-      "Standards Chairman"
-    ],
-    "gradDate": "TBD",
-    "committee": "EC"
-  },
-  {
-    "name": "Dustin Chancey",
-    "grad": "Alpha Alpha",
-    "positions": [
-      "Scholarship Chairman"
-    ],
-    "gradDate": "TBD",
-    "committee": "EC"
-  },
-  {
-    "name": "Jesus Cruz",
-    "grad": "Alpha Alpha",
-    "positions": [
-      "Fundraising Chairman"
+      "Formal Chair"
     ],
     "gradDate": "TBD",
     "committee": "OC"
   },
   {
+    "name": "Matthew Warthon",
+    "grad": "Omega",
+    "positions": [],
+    "gradDate": "TBD",
+    "committee": ""
+  },
+  {
+    "name": "Dustin Chancey",
+    "grad": "Omega",
+    "positions": [],
+    "gradDate": "TBD",
+    "committee": ""
+  },
+  {
+    "name": "Jesus Cruz",
+    "grad": "Alpha Alpha",
+    "positions": [],
+    "gradDate": "TBD",
+    "committee": ""
+  },
+  {
     "name": "Tyler Hooks",
     "grad": "Alpha Alpha",
     "positions": [
-      "Brotherhood Chairman",
       "Huntsman"
     ],
     "gradDate": "TBD",
-    "committee": "EC, OC"
+    "committee": "OC"
   },
   {
     "name": "Yahel Lazarov",
     "grad": "Alpha Alpha",
     "positions": [
-      "Queastor"
+      "Queastor",
+      "Fundraising Chairman"
     ],
     "gradDate": "TBD",
     "committee": "EC"
@@ -161,11 +134,9 @@
   {
     "name": "Josh Lee",
     "grad": "Alpha Alpha",
-    "positions": [
-      "IT Chair"
-    ],
+    "positions": [],
     "gradDate": "TBD",
-    "committee": "OC"
+    "committee": ""
   },
   {
     "name": "Shayan Mirfakhraie",
@@ -176,9 +147,10 @@
   },
   {
     "name": "Israel Bracamonte",
-    "grad": "Alpha Beta",
+    "grad": "Alpha Alpha",
     "positions": [
-      "Social Chairman"
+      "Social Chairman",
+      "Recruitment Chairman"
     ],
     "gradDate": "TBD",
     "committee": "OC"
@@ -186,17 +158,15 @@
   {
     "name": "Cristian Caballero",
     "grad": "Alpha Beta",
-    "positions": [
-      "Health and Wellness Chair"
-    ],
+    "positions": [],
     "gradDate": "TBD",
-    "committee": "OC"
+    "committee": ""
   },
   {
     "name": "Eitan Ehrlich",
     "grad": "Alpha Beta",
     "positions": [
-      "Community Service Chairman"
+      "FSC Delegate/Chapter Editor"
     ],
     "gradDate": "TBD",
     "committee": "OC"
@@ -205,19 +175,19 @@
     "name": "Tyler Herceg",
     "grad": "Alpha Beta",
     "positions": [
-      "Chapter Editor / FSC Delegate"
+      "IT chair"
     ],
     "gradDate": "TBD",
-    "committee": "EC"
+    "committee": "OC"
   },
   {
     "name": "Justin “Mateo” Inzunza",
     "grad": "Alpha Beta",
     "positions": [
-      "Historian"
+      "Kustos"
     ],
     "gradDate": "TBD",
-    "committee": "OC"
+    "committee": "EC"
   },
   {
     "name": "Moeed Khan",
@@ -230,7 +200,8 @@
     "name": "Andrew Lopez",
     "grad": "Alpha Beta",
     "positions": [
-      "Tribune"
+      "Tribune",
+      "RMF"
     ],
     "gradDate": "TBD",
     "committee": "EC"
@@ -239,10 +210,73 @@
     "name": "Terry Molder",
     "grad": "Alpha Beta",
     "positions": [
+      "Historian",
       "Apparel Chairman"
     ],
     "gradDate": "TBD",
     "committee": "OC"
+  },
+  {
+    "name": "Aiden Espinoza",
+    "grad": "Alpha Beta",
+    "positions": [
+      "Community Service Chair"
+    ],
+    "gradDate": "TBD",
+    "committee": "OC"
+  },
+  {
+    "name": "Zechariah Gonzales-Amaya",
+    "grad": "Alpha Gamma",
+    "positions": [],
+    "gradDate": "TBD",
+    "committee": ""
+  },
+  {
+    "name": "Axel Lopez Adame",
+    "grad": "Alpha Gamma",
+    "positions": [
+      "Health and Wellness Chair"
+    ],
+    "gradDate": "TBD",
+    "committee": "OC"
+  },
+  {
+    "name": "Yahir Matias",
+    "grad": "Alpha Gamma",
+    "positions": [
+      "Scholarship Chairman"
+    ],
+    "gradDate": "TBD",
+    "committee": "EC"
+  },
+  {
+    "name": "Max Pierron",
+    "grad": "Alpha Gamma",
+    "positions": [],
+    "gradDate": "TBD",
+    "committee": ""
+  },
+  {
+    "name": "Maximiliano Rubalcava",
+    "grad": "Alpha Gamma",
+    "positions": [],
+    "gradDate": "TBD",
+    "committee": ""
+  },
+  {
+    "name": "Adrian Ruelas Gamboa",
+    "grad": "Alpha Gamma",
+    "positions": [],
+    "gradDate": "TBD",
+    "committee": ""
+  },
+  {
+    "name": "",
+    "grad": "Alpha Gamma",
+    "positions": [],
+    "gradDate": "TBD",
+    "committee": ""
   },
   {
     "name": "",
