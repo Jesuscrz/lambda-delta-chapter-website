@@ -230,6 +230,52 @@
   font-size: 0.65rem;
   margin-top: 4px;
   flex-shrink: 0;
+  opacity: 0.4;
+  animation: star-chase 2.4s ease-in-out infinite;
+}
+
+@keyframes star-chase {
+  0% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  18% {
+    opacity: 0.85;
+    transform: scale(1.25);
+  }
+  35% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+}
+
+.side-competition-item:nth-child(1) .side-competition-bullet {
+  animation-delay: 0s;
+}
+.side-competition-item:nth-child(2) .side-competition-bullet {
+  animation-delay: 0.3s;
+}
+.side-competition-item:nth-child(3) .side-competition-bullet {
+  animation-delay: 0.6s;
+}
+.side-competition-item:nth-child(4) .side-competition-bullet {
+  animation-delay: 0.9s;
+}
+.side-competition-item:nth-child(5) .side-competition-bullet {
+  animation-delay: 1.2s;
+}
+.side-competition-item:nth-child(6) .side-competition-bullet {
+  animation-delay: 1.5s;
+}
+.side-competition-item:nth-child(7) .side-competition-bullet {
+  animation-delay: 1.8s;
+}
+.side-competition-item:nth-child(8) .side-competition-bullet {
+  animation-delay: 2.1s;
 }
 
 /* ========================================================================
@@ -889,8 +935,10 @@
   .detail-card,
   .team-score,
   .skeleton,
-  .side-competitions-banner {
+  .side-competitions-banner,
+  .side-competition-bullet {
     transition: none;
     animation: none;
+    opacity: 1;
   }
 }
