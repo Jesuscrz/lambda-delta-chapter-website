@@ -1,7 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import '../../styles/secrete.css';
-import secret_F25 from '../../assets/videos/secret/secret-F25.mov';
-
 const SecretePage = () => {
   const [displayedText, setDisplayedText] = useState('');
   const [msg, setMsg] = useState('');
@@ -18,7 +16,7 @@ const SecretePage = () => {
 
   const typingSpeed = 100;
 
-  const videos = [secret_F25];
+  const videos = [];
 
   const videoTitles = ['Fall 2025', 'Spring 2025'];
 
