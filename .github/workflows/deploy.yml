@@ -43,7 +43,7 @@ jobs:
           VITE_SHEET_RANGE_CALLATHON: ${{ secrets.VITE_SHEET_RANGE_CALLATHON }}
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: frontend/dist
 
