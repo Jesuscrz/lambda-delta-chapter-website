@@ -15,7 +15,8 @@ const Challenge = () => {
 
   const questions = ['Are you a Sigma Chi?', 'Begin...', '...stan...'];
   const correctAnswers = ['i am', 'con', 'tine'];
-  const typingSpeed = 150;
+  const typingSpeed = 50;
+  
 
   useEffect(() => {
     if (questionIndex < questions.length) {

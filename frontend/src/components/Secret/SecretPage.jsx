@@ -1,5 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import '../../styles/secrete.css';
+import secretF25 from '../../assets/videos/secret-videos/secret-F25.mov';
+import F26Bonfire from '../../assets/videos/secret-videos/F26_Bonfire.MP4';
+
 const SecretePage = () => {
   const [displayedText, setDisplayedText] = useState('');
   const [msg, setMsg] = useState('');
@@ -14,11 +17,11 @@ const SecretePage = () => {
     'Bidding you Godspeed, my brothers, I greet you forever in the sacred bonds of Sigma Chi!',
   ];
 
-  const typingSpeed = 100;
+  const typingSpeed = 50;
 
-  const videos = [];
+  const videos = [secretF25, F26Bonfire];
 
-  const videoTitles = ['Fall 2025', 'Spring 2025'];
+  const videoTitles = ['Fall 2025', 'Fall 2026 Bonfire'];
 
   useEffect(() => {
     if (msgIdx < msgs.length) {
@@ -59,17 +62,14 @@ const SecretePage = () => {
                 key={index}
                 className="secret-video"
                 controls
-                autoPlay={index === 0}
+                playsInline
               >
                 <source src={videoSrc} type="video/mp4" />
+                <source src={videoSrc} type="video/quicktime" />
                 Your browser does not support the video tag.
               </video>
             </div>
           ))}
-        </div>
-        <h1 className="video-title">{videoTitles[videoTitles.length - 1]}</h1>
-        <div className="coming-soon-card">
-          <p className="coming-soon-holder">Coming Soon ...</p>
         </div>
         <div className="inventor-note">
           <p>
